@@ -1,6 +1,6 @@
 # Adversary levels
 
-**Status: draft.** Every scenario and evasion in this repository is stated against one of these levels. Change them only by a decision in `README.md`. The levels match those in [redteam-pouw](https://github.com/ai-verification-observatory/redteam-pouw/blob/main/threat-models/adversary-levels.md), so results can be compared across repositories.
+**Status: draft.** Every scenario and evasion in this repository is stated against one of these levels. Change them only by a decision in `README.md`. The levels match those in [redteam-pouw](https://github.com/OpenLabAIVerification/redteam-pouw/blob/main/threat-models/adversary-levels.md), so results can be compared across repositories.
 
 The operator declares a workload on known compute and wants to run undeclared work as well (for example, training while declaring inference) without a detector noticing. The verifier sees only the signal channels the scenario gives it.
 

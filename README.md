@@ -6,13 +6,13 @@
 
 [![Status: scaffold](https://img.shields.io/badge/status-scaffold-lightgrey)](#status)
 [![Licence: Apache-2.0 + CC BY 4.0](https://img.shields.io/badge/licence-Apache--2.0%20%2B%20CC%20BY%204.0-D22128)](#repository)
-[![AI Verification Observatory](https://img.shields.io/badge/org-AI%20Verification%20Observatory-0a3d62)](https://github.com/ai-verification-observatory)
+[![AI Verification Observatory](https://img.shields.io/badge/org-AI%20Verification%20Observatory-0a3d62)](https://github.com/OpenLabAIVerification)
 
 </div>
 
 A benchmark for statistical detectors of undeclared work. A detector reads signals from a machine or a data centre (power, network traffic, telemetry, timing) and decides whether the declared workload accounts for everything that ran. The benchmark scores detectors against a fixed suite of scenarios and evasion strategies, under stated threat models, with one set of metrics.
 
-[Baker et al. (2025)](https://arxiv.org/abs/2507.15916) split verification of rules on large-scale AI into subgoals. This repository targets subgoal 2(A): verifying that the use of known AI data centres is accounted for. [Inference Proofs](https://github.com/ai-verification-observatory/inference-proofs) covers subgoal 1(A), that declared outputs were generated as claimed.
+[Baker et al. (2025)](https://arxiv.org/abs/2507.15916) split verification of rules on large-scale AI into subgoals. This repository targets subgoal 2(A): verifying that the use of known AI data centres is accounted for. [Inference Proofs](https://github.com/OpenLabAIVerification/inference-proofs) covers subgoal 1(A), that declared outputs were generated as claimed.
 
 ## Status
 
@@ -103,9 +103,9 @@ The organisation's rules apply. In short:
 
 | Repository | Role |
 |---|---|
-| [inference-proofs](https://github.com/ai-verification-observatory/inference-proofs) | Benchmark for proving declared inference (subgoal 1(A)) |
-| [redteam](https://github.com/ai-verification-observatory/redteam), [redteam-pouw](https://github.com/ai-verification-observatory/redteam-pouw) | Adversarial work on verification schemes; evasions found there can join the suite here |
-| [knowledge-base](https://github.com/ai-verification-observatory/knowledge-base) | Where findings land |
+| [inference-proofs](https://github.com/OpenLabAIVerification/inference-proofs) | Benchmark for proving declared inference (subgoal 1(A)) |
+| [redteam](https://github.com/OpenLabAIVerification/redteam), [redteam-pouw](https://github.com/OpenLabAIVerification/redteam-pouw) | Adversarial work on verification schemes; evasions found there can join the suite here |
+| [knowledge-base](https://github.com/OpenLabAIVerification/knowledge-base) | Where findings land |
 | This repository | Scenarios, detectors, evasions and scores for undeclared work (subgoal 2(A)) |
 
 ## Decisions
@@ -118,6 +118,6 @@ Every choice of scenario, metric and evasion suite lands here, with its reason.
 
 ## Repository
 
-Part of the [AI Verification Observatory](https://github.com/ai-verification-observatory). Maintained by Tom Kimpson ([@tomkimpson](https://github.com/tomkimpson)) and Abdel ([@AbdelStark](https://github.com/AbdelStark)). Code is licensed under [Apache-2.0](LICENSE); text under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Coding agents read [AGENTS.md](AGENTS.md) first. Prior work is in [`sources.md`](sources.md).
+Part of the [AI Verification Observatory](https://github.com/OpenLabAIVerification). Maintained by Tom Kimpson ([@tomkimpson](https://github.com/tomkimpson)) and Abdel ([@AbdelStark](https://github.com/AbdelStark)). Code is licensed under [Apache-2.0](LICENSE); text under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Coding agents read [AGENTS.md](AGENTS.md) first. Prior work is in [`sources.md`](sources.md).
 
-Working on a detector, a channel or an evasion? [Open an issue](https://github.com/ai-verification-observatory/workload-detectors/issues).
+Working on a detector, a channel or an evasion? [Open an issue](https://github.com/OpenLabAIVerification/workload-detectors/issues).

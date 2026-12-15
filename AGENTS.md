@@ -18,7 +18,7 @@ A benchmark for statistical detectors of undeclared work on declared AI compute.
 
 ## Knowledge base
 
-Shared findings live in https://github.com/ai-verification-observatory/knowledge-base. Read `index.md` and the relevant track before starting. Results go there as findings, following its `AGENTS.md`.
+Shared findings live in https://github.com/OpenLabAIVerification/knowledge-base. Read `index.md` and the relevant track before starting. Results go there as findings, following its `AGENTS.md`.
 
 ## Commands
 
